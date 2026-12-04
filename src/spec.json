@@ -275,7 +275,8 @@
             "label": "Urgente"
           }
         ]
-      }
+      },
+      "view": "table"
     },
     {
       "id": "scadenzario-misure",
@@ -427,7 +428,8 @@
             "label": "Scaduta"
           }
         ]
-      }
+      },
+      "view": "table"
     },
     {
       "id": "obiettivi-piano",
@@ -579,7 +581,8 @@
             "label": "In ritardo"
           }
         ]
-      }
+      },
+      "view": "table"
     },
     {
       "id": "tempi-procedimenti",
@@ -721,7 +724,8 @@
             "label": "Oltre termine"
           }
         ]
-      }
+      },
+      "view": "table"
     },
     {
       "id": "mail",
