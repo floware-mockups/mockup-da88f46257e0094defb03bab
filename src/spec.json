@@ -1,0 +1,498 @@
+{
+  "title": "Segreteria e direzione dell’ente",
+  "description": "Strumento di coordinamento per attività, scadenze, obiettivi e procedimenti di enti immaginari. I dati sono esempi inventati; le proposte automatiche richiedono sempre conferma del Segretario.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "attivita",
+      "title": "Attività e decisioni",
+      "description": "Bacheca delle attività da coordinare, con fasi di lavorazione ripetute e priorità evidenziate.",
+      "metrics": [
+        {
+          "label": "Da fare",
+          "value": "3"
+        },
+        {
+          "label": "In corso",
+          "value": "2"
+        },
+        {
+          "label": "In attesa di altri",
+          "value": "1"
+        },
+        {
+          "label": "Scaduti",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Titolo",
+        "Ente",
+        "Settore",
+        "Origine",
+        "Responsabile",
+        "Scadenza",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Verificare schema di convenzione",
+          "Comune di Borgoverde",
+          "Affari generali",
+          "Conferenza dei responsabili",
+          "Segretario",
+          "08/12/2026",
+          "Alta",
+          "In corso"
+        ],
+        [
+          "Aggiornare quadro delle entrate",
+          "Comune di Valfiorita",
+          "Finanziario",
+          "Personale",
+          "Responsabile Finanziario",
+          "05/12/2026",
+          "Urgente",
+          "Scaduto"
+        ],
+        [
+          "Rivedere cronoprogramma lavori",
+          "Unione dei Comuni del Lago",
+          "Tecnico",
+          "Mail",
+          "Responsabile Area Tecnica",
+          "11/12/2026",
+          "Media",
+          "Da fare"
+        ],
+        [
+          "Coordinare calendario dei servizi",
+          "Comune di Borgoverde",
+          "Servizi alla persona",
+          "Conferenza dei responsabili",
+          "Responsabile Servizi alla persona",
+          "16/12/2026",
+          "Media",
+          "In attesa di altri"
+        ],
+        [
+          "Consolidare report dei controlli",
+          "Comune di Valfiorita",
+          "Polizia locale",
+          "Controlli",
+          "Responsabile Polizia locale",
+          "03/12/2026",
+          "Alta",
+          "Scaduto"
+        ],
+        [
+          "Preparare nota di indirizzo",
+          "Unione dei Comuni del Lago",
+          "Affari generali",
+          "Personale",
+          "Segretario",
+          "09/12/2026",
+          "Bassa",
+          "Da fare"
+        ],
+        [
+          "Controllare aggiornamento previsioni",
+          "Comune di Valfiorita",
+          "Finanziario",
+          "Mail",
+          "Responsabile Finanziario",
+          "14/12/2026",
+          "Alta",
+          "In corso"
+        ],
+        [
+          "Confermare quadro degli interventi",
+          "Comune di Borgoverde",
+          "Tecnico",
+          "Controlli",
+          "Responsabile Area Tecnica",
+          "18/12/2026",
+          "Bassa",
+          "Da fare"
+        ]
+      ],
+      "form": [
+        "Titolo",
+        "Ente",
+        "Settore",
+        "Origine",
+        "Responsabile",
+        "Scadenza",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "scadenzario-misure",
+      "title": "Scadenzario e misure",
+      "description": "Bacheca degli adempimenti e delle misure di programmazione, trasparenza e controllo.",
+      "metrics": [
+        {
+          "label": "Voci attive",
+          "value": "8"
+        },
+        {
+          "label": "In scadenza a 14 giorni",
+          "value": "3"
+        },
+        {
+          "label": "Scadute",
+          "value": "2"
+        },
+        {
+          "label": "Misure non attuate",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Voce",
+        "Tipo",
+        "Categoria",
+        "Ente",
+        "Responsabile",
+        "Ricorrenza",
+        "Prossima scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Riepilogo verifiche periodiche",
+          "Adempimento",
+          "Controlli",
+          "Comune di Borgoverde",
+          "Segretario",
+          "Trimestrale",
+          "06/12/2026",
+          "Scaduta"
+        ],
+        [
+          "Aggiornamento sezione informativa",
+          "Misura generale",
+          "Trasparenza",
+          "Comune di Valfiorita",
+          "Responsabile Affari generali",
+          "Semestrale",
+          "10/12/2026",
+          "In corso"
+        ],
+        [
+          "Ricognizione misure di prevenzione",
+          "Misura specifica",
+          "Anticorruzione",
+          "Unione dei Comuni del Lago",
+          "Segretario",
+          "Annuale",
+          "12/12/2026",
+          "Non attuata"
+        ],
+        [
+          "Verifica stato obiettivi",
+          "Adempimento",
+          "Programmazione",
+          "Comune di Borgoverde",
+          "Responsabile Finanziario",
+          "Trimestrale",
+          "16/12/2026",
+          "Da avviare"
+        ],
+        [
+          "Rilevazione attività formative",
+          "Misura generale",
+          "Personale",
+          "Comune di Valfiorita",
+          "Responsabile Servizi alla persona",
+          "Annuale",
+          "20/12/2026",
+          "In corso"
+        ],
+        [
+          "Controllo campione procedimenti",
+          "Misura specifica",
+          "Controlli",
+          "Unione dei Comuni del Lago",
+          "Segretario",
+          "Semestrale",
+          "28/11/2026",
+          "Scaduta"
+        ],
+        [
+          "Verifica pubblicazione atti",
+          "Adempimento",
+          "Trasparenza",
+          "Comune di Borgoverde",
+          "Responsabile Affari generali",
+          "Mensile",
+          "22/12/2026",
+          "Da avviare"
+        ],
+        [
+          "Monitoraggio piano operativo",
+          "Misura generale",
+          "Programmazione",
+          "Comune di Valfiorita",
+          "Responsabile Area Tecnica",
+          "Trimestrale",
+          "08/01/2027",
+          "Attuata"
+        ]
+      ],
+      "form": [
+        "Voce",
+        "Tipo",
+        "Categoria",
+        "Ente",
+        "Responsabile",
+        "Ricorrenza",
+        "Prossima scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "obiettivi-piano",
+      "title": "Obiettivi e piano operativo",
+      "description": "Bacheca di avanzamento degli obiettivi con attenzione alle attività a rischio e in ritardo.",
+      "metrics": [
+        {
+          "label": "Monitorati",
+          "value": "8"
+        },
+        {
+          "label": "A rischio",
+          "value": "2"
+        },
+        {
+          "label": "In ritardo",
+          "value": "2"
+        },
+        {
+          "label": "Raggiunti",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Codice",
+        "Titolo",
+        "Settore",
+        "Responsabile",
+        "Indicatore",
+        "Valore atteso",
+        "Valore attuale",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "OB-01",
+          "Ridurre tempi di risposta interna",
+          "Affari generali",
+          "Segretario",
+          "Richieste evase entro termine",
+          "90%",
+          "72%",
+          "A rischio"
+        ],
+        [
+          "OB-02",
+          "Aggiornare previsione finanziaria",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "Scostamento rilevato",
+          "5%",
+          "8%",
+          "In ritardo"
+        ],
+        [
+          "OB-03",
+          "Completare ricognizione interventi",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Interventi censiti",
+          "100%",
+          "80%",
+          "In linea"
+        ],
+        [
+          "OB-04",
+          "Coordinare calendario dei servizi",
+          "Servizi alla persona",
+          "Responsabile Servizi alla persona",
+          "Attività coordinate",
+          "12",
+          "9",
+          "In linea"
+        ],
+        [
+          "OB-05",
+          "Consolidare report periodici",
+          "Polizia locale",
+          "Responsabile Polizia locale",
+          "Report completati",
+          "4",
+          "2",
+          "In ritardo"
+        ],
+        [
+          "OB-06",
+          "Semplificare flussi documentali",
+          "Affari generali",
+          "Segretario",
+          "Flussi aggiornati",
+          "6",
+          "6",
+          "Raggiunto"
+        ],
+        [
+          "OB-07",
+          "Completare quadro delle entrate",
+          "Finanziario",
+          "Responsabile Finanziario",
+          "Voci verificate",
+          "20",
+          "14",
+          "A rischio"
+        ],
+        [
+          "OB-08",
+          "Aggiornare piano operativo",
+          "Tecnico",
+          "Responsabile Area Tecnica",
+          "Azioni registrate",
+          "10",
+          "10",
+          "Raggiunto"
+        ]
+      ],
+      "form": [
+        "Codice",
+        "Titolo",
+        "Settore",
+        "Responsabile",
+        "Indicatore",
+        "Valore atteso",
+        "Valore attuale",
+        "Stato"
+      ]
+    },
+    {
+      "id": "tempi-procedimenti",
+      "title": "Tempi dei procedimenti",
+      "description": "Bacheca per individuare procedimenti in corso, prossimi al termine e oltre termine.",
+      "metrics": [
+        {
+          "label": "Monitorati",
+          "value": "8"
+        },
+        {
+          "label": "In scadenza",
+          "value": "2"
+        },
+        {
+          "label": "Oltre termine",
+          "value": "2"
+        },
+        {
+          "label": "Conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Procedimento",
+        "Settore",
+        "Avvio",
+        "Termine (giorni)",
+        "Scadenza",
+        "Giorni residui",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Aggiornamento convenzione tra enti",
+          "Affari generali",
+          "24/11/2026",
+          "30",
+          "24/12/2026",
+          "20",
+          "In corso"
+        ],
+        [
+          "Verifica rendiconto periodico",
+          "Finanziario",
+          "18/11/2026",
+          "20",
+          "08/12/2026",
+          "4",
+          "In scadenza"
+        ],
+        [
+          "Ricognizione intervento manutentivo",
+          "Tecnico",
+          "20/10/2026",
+          "30",
+          "19/11/2026",
+          "-15",
+          "Oltre termine"
+        ],
+        [
+          "Coordinamento servizio stagionale",
+          "Servizi alla persona",
+          "25/11/2026",
+          "25",
+          "20/12/2026",
+          "16",
+          "In corso"
+        ],
+        [
+          "Istruttoria report di attività",
+          "Polizia locale",
+          "10/11/2026",
+          "20",
+          "30/11/2026",
+          "-4",
+          "Oltre termine"
+        ],
+        [
+          "Rilascio attestazione interna",
+          "Affari generali",
+          "18/11/2026",
+          "10",
+          "28/11/2026",
+          "0",
+          "Concluso"
+        ],
+        [
+          "Verifica quadro previsionale",
+          "Finanziario",
+          "27/11/2026",
+          "14",
+          "11/12/2026",
+          "7",
+          "In scadenza"
+        ],
+        [
+          "Chiusura ricognizione tecnica",
+          "Tecnico",
+          "23/11/2026",
+          "10",
+          "03/12/2026",
+          "0",
+          "Concluso"
+        ]
+      ],
+      "form": [
+        "Procedimento",
+        "Settore",
+        "Avvio",
+        "Termine (giorni)",
+        "Scadenza",
+        "Giorni residui",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
