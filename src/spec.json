@@ -4,6 +4,107 @@
   "accent": "indigo",
   "pages": [
     {
+      "id": "cruscotto",
+      "title": "Cruscotto",
+      "description": "Sintesi per settore di attività, misure, obiettivi e procedimenti.",
+      "metrics": [
+        {
+          "label": "Task scaduti",
+          "value": "2"
+        },
+        {
+          "label": "Misure non attuate",
+          "value": "1"
+        },
+        {
+          "label": "Obiettivi a rischio o in ritardo",
+          "value": "4"
+        },
+        {
+          "label": "Procedimenti oltre termine",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Settore",
+        "Semaforo",
+        "Task aperti",
+        "Obiettivi in ritardo",
+        "Procedimenti oltre termine"
+      ],
+      "rows": [
+        [
+          "Affari generali",
+          "Giallo",
+          "2",
+          "1",
+          "0"
+        ],
+        [
+          "Finanziario",
+          "Rosso",
+          "2",
+          "2",
+          "0"
+        ],
+        [
+          "Tecnico",
+          "Giallo",
+          "2",
+          "0",
+          "1"
+        ],
+        [
+          "Servizi alla persona",
+          "Verde",
+          "1",
+          "0",
+          "0"
+        ],
+        [
+          "Polizia locale",
+          "Rosso",
+          "1",
+          "1",
+          "1"
+        ]
+      ],
+      "form": [
+        "Settore",
+        "Semaforo",
+        "Task aperti",
+        "Obiettivi in ritardo",
+        "Procedimenti oltre termine"
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "rowRules": [
+          {
+            "column": 1,
+            "when": "equals",
+            "value": "Verde",
+            "tone": "success",
+            "label": "Verde"
+          },
+          {
+            "column": 1,
+            "when": "equals",
+            "value": "Giallo",
+            "tone": "warning",
+            "label": "Giallo"
+          },
+          {
+            "column": 1,
+            "when": "equals",
+            "value": "Rosso",
+            "tone": "danger",
+            "label": "Rosso"
+          }
+        ]
+      }
+    },
+    {
       "id": "attivita",
       "title": "Attività e decisioni",
       "description": "Bacheca delle attività da coordinare, con fasi di lavorazione ripetute e priorità evidenziate.",
@@ -126,7 +227,55 @@
         "Scadenza",
         "Priorità",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "rowRules": [
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "In attesa",
+            "tone": "warning",
+            "label": "In attesa di altri"
+          },
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Scaduto",
+            "tone": "danger",
+            "label": "Scaduto"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Bassa",
+            "tone": "green",
+            "label": "Bassa"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Media",
+            "tone": "yellow",
+            "label": "Media"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Alta",
+            "tone": "orange",
+            "label": "Alta"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Urgente",
+            "tone": "red",
+            "label": "Urgente"
+          }
+        ]
+      }
     },
     {
       "id": "scadenzario-misure",
@@ -251,7 +400,34 @@
         "Ricorrenza",
         "Prossima scadenza",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "rowRules": [
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Attuata",
+            "tone": "success",
+            "label": "Attuata"
+          },
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Non attuata",
+            "tone": "warning",
+            "label": "Non attuata"
+          },
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Scaduta",
+            "tone": "danger",
+            "label": "Scaduta"
+          }
+        ]
+      }
     },
     {
       "id": "obiettivi-piano",
@@ -376,7 +552,34 @@
         "Valore atteso",
         "Valore attuale",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "rowRules": [
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "Raggiunto",
+            "tone": "success",
+            "label": "Raggiunto"
+          },
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "A rischio",
+            "tone": "warning",
+            "label": "A rischio"
+          },
+          {
+            "column": 7,
+            "when": "equals",
+            "value": "In ritardo",
+            "tone": "danger",
+            "label": "In ritardo"
+          }
+        ]
+      }
     },
     {
       "id": "tempi-procedimenti",
@@ -491,8 +694,325 @@
         "Scadenza",
         "Giorni residui",
         "Stato"
-      ]
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true,
+        "rowRules": [
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Concluso",
+            "tone": "success",
+            "label": "Concluso"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "In scadenza",
+            "tone": "warning",
+            "label": "In scadenza"
+          },
+          {
+            "column": 6,
+            "when": "equals",
+            "value": "Oltre termine",
+            "tone": "danger",
+            "label": "Oltre termine"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mail",
+      "title": "Mail",
+      "description": "Messaggi in ingresso e proposte di task da sottoporre a conferma.",
+      "metrics": [
+        {
+          "label": "Non lette",
+          "value": "3"
+        },
+        {
+          "label": "Da confermare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Ricevuta",
+        "Mittente",
+        "Oggetto",
+        "Ente",
+        "Stato",
+        "Task proposto",
+        "Proposta"
+      ],
+      "rows": [
+        [
+          "02/12/2026",
+          "protocollo@esempio.it",
+          "Richiesta di aggiornamento del quadro delle entrate",
+          "Comune di Valfiorita",
+          "Non letta",
+          "Verificare il quadro delle entrate — 05/12/2026",
+          "Da confermare"
+        ],
+        [
+          "01/12/2026",
+          "tecnico@esempio.it",
+          "Cronoprogramma degli interventi",
+          "Unione dei Comuni del Lago",
+          "Letta",
+          "Rivedere il cronoprogramma — 11/12/2026",
+          "Da confermare"
+        ],
+        [
+          "30/11/2026",
+          "servizi@esempio.it",
+          "Calendario delle attività invernali",
+          "Comune di Borgoverde",
+          "Trasformata in task",
+          "Coordinare il calendario dei servizi — 16/12/2026",
+          "Confermata"
+        ],
+        [
+          "29/11/2026",
+          "affarigenerali@esempio.it",
+          "Schema di convenzione tra enti",
+          "Comune di Borgoverde",
+          "Non letta",
+          "Verificare lo schema di convenzione — 08/12/2026",
+          "Da confermare"
+        ],
+        [
+          "28/11/2026",
+          "controlli@esempio.it",
+          "Esito delle verifiche periodiche",
+          "Comune di Valfiorita",
+          "Letta",
+          "Aggiornare il riepilogo delle verifiche — 12/12/2026",
+          "Scartata"
+        ],
+        [
+          "27/11/2026",
+          "segreteria@esempio.it",
+          "Nota di indirizzo per i responsabili",
+          "Unione dei Comuni del Lago",
+          "Non letta",
+          "Preparare una nota di coordinamento — 09/12/2026",
+          "Da confermare"
+        ]
+      ],
+      "form": [
+        "Ricevuta",
+        "Mittente",
+        "Oggetto",
+        "Ente",
+        "Stato",
+        "Task proposto",
+        "Proposta"
+      ],
+      "statusColumn": 4,
+      "behavior": {
+        "v": 1,
+        "striped": true
+      }
+    },
+    {
+      "id": "ferie-assenze",
+      "title": "Ferie e assenze",
+      "description": "Richieste di ferie, permessi e altre assenze, con sostituzioni e stato di autorizzazione.",
+      "metrics": [
+        {
+          "label": "Spettanti 2026",
+          "value": "30"
+        },
+        {
+          "label": "Fruiti",
+          "value": "8"
+        },
+        {
+          "label": "Residui 2026",
+          "value": "22"
+        },
+        {
+          "label": "Residui anno precedente",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Tipo",
+        "Dal",
+        "Al",
+        "Giorni",
+        "Enti interessati",
+        "Sostituto",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Ferie",
+          "15/06/2026",
+          "19/06/2026",
+          "5",
+          "Comune di Borgoverde",
+          "Responsabile Affari generali",
+          "Richiesta"
+        ],
+        [
+          "Festività soppresse",
+          "06/07/2026",
+          "07/07/2026",
+          "2",
+          "Comune di Valfiorita",
+          "Responsabile Finanziario",
+          "Autorizzata"
+        ],
+        [
+          "Permesso",
+          "22/06/2026",
+          "22/06/2026",
+          "1",
+          "Unione dei Comuni del Lago",
+          "Responsabile Area Tecnica",
+          "Fruita"
+        ],
+        [
+          "Malattia",
+          "02/12/2026",
+          "03/12/2026",
+          "2",
+          "Comune di Borgoverde",
+          "Segretario",
+          "Richiesta"
+        ],
+        [
+          "Formazione",
+          "14/09/2026",
+          "15/09/2026",
+          "2",
+          "Comune di Valfiorita",
+          "Responsabile Servizi alla persona",
+          "Autorizzata"
+        ],
+        [
+          "Ferie",
+          "27/07/2026",
+          "31/07/2026",
+          "5",
+          "Unione dei Comuni del Lago",
+          "Responsabile Polizia locale",
+          "Fruita"
+        ]
+      ],
+      "form": [
+        "Tipo",
+        "Dal",
+        "Al",
+        "Giorni",
+        "Enti interessati",
+        "Sostituto",
+        "Stato"
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true
+      }
+    },
+    {
+      "id": "guida",
+      "title": "Guida",
+      "description": "Riferimento rapido alle pagine e alle funzioni della bozza.",
+      "metrics": [
+        {
+          "label": "Pagine descritte",
+          "value": "7"
+        },
+        {
+          "label": "Funzioni spiegate",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Sezione",
+        "Funzione",
+        "Come si usa"
+      ],
+      "rows": [
+        [
+          "Cruscotto",
+          "Panoramica",
+          "Consulta contatori e sintesi per settore."
+        ],
+        [
+          "Attività e decisioni",
+          "Attività",
+          "Segui responsabili, priorità, scadenze e stato."
+        ],
+        [
+          "Scadenzario e misure",
+          "Adempimenti",
+          "Controlla scadenze, responsabili e attuazione."
+        ],
+        [
+          "Obiettivi",
+          "Avanzamento",
+          "Verifica indicatori e obiettivi a rischio."
+        ],
+        [
+          "Tempi dei procedimenti",
+          "Termini",
+          "Individua procedimenti in scadenza o oltre termine."
+        ],
+        [
+          "Mail",
+          "Messaggi",
+          "Consulta messaggi e proposte di task."
+        ],
+        [
+          "Ferie e assenze",
+          "Richieste",
+          "Controlla periodi, sostituti e autorizzazioni."
+        ],
+        [
+          "Funzioni",
+          "Filtri",
+          "Usa ricerca e filtri disponibili per restringere l’elenco."
+        ],
+        [
+          "Funzioni",
+          "Aggiungi",
+          "Compila il modulo e seleziona Aggiungi per inserire una riga."
+        ],
+        [
+          "Funzioni",
+          "Dettaglio",
+          "Apri Dettaglio sulla riga per vedere tutti i campi."
+        ],
+        [
+          "Funzioni",
+          "Cambia stato",
+          "Usa il pulsante sulla riga per aggiornare lo stato."
+        ],
+        [
+          "Funzioni",
+          "Esportazione",
+          "Consulta le opzioni di esportazione disponibili nella pagina."
+        ]
+      ],
+      "form": [
+        "Sezione",
+        "Funzione",
+        "Come si usa"
+      ],
+      "behavior": {
+        "v": 1,
+        "striped": true
+      }
     }
   ],
-  "layout": "bacheca"
+  "layout": "bacheca",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "moderno"
+  }
 }
