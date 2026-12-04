@@ -728,6 +728,107 @@
       "view": "table"
     },
     {
+      "id": "calendario",
+      "title": "Calendario",
+      "description": "Calendario personale collegato (dimostrativo)",
+      "metrics": [
+        {
+          "label": "Eventi del mese",
+          "value": "8"
+        },
+        {
+          "label": "Questa settimana",
+          "value": "3"
+        },
+        {
+          "label": "Sincronizzati",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Voce",
+        "Ente",
+        "Tipo",
+        "Origine"
+      ],
+      "rows": [
+        [
+          "30/11/2026",
+          "09:00",
+          "Verifica dei procedimenti oltre termine",
+          "Comune di Borgoverde",
+          "Task",
+          "App"
+        ],
+        [
+          "03/12/2026",
+          "10:30",
+          "Consolidare report dei controlli",
+          "Comune di Valfiorita",
+          "Task",
+          "App"
+        ],
+        [
+          "06/12/2026",
+          "12:00",
+          "Riepilogo verifiche periodiche",
+          "Comune di Borgoverde",
+          "Scadenza",
+          "App"
+        ],
+        [
+          "08/12/2026",
+          "09:30",
+          "Verificare schema di convenzione",
+          "Comune di Borgoverde",
+          "Task",
+          "Calendario personale"
+        ],
+        [
+          "12/12/2026",
+          "11:00",
+          "Ricognizione misure di prevenzione",
+          "Unione dei Comuni del Lago",
+          "Misura",
+          "App"
+        ],
+        [
+          "16/12/2026",
+          "14:30",
+          "Coordinare calendario dei servizi",
+          "Comune di Borgoverde",
+          "Seduta",
+          "Calendario personale"
+        ],
+        [
+          "20/12/2026",
+          "09:00",
+          "Rilevazione attività formative",
+          "Comune di Valfiorita",
+          "Scadenza",
+          "App"
+        ],
+        [
+          "22/12/2026",
+          "08:30",
+          "Assenza programmata",
+          "Unione dei Comuni del Lago",
+          "Assenza",
+          "Calendario personale"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Voce",
+        "Ente",
+        "Tipo",
+        "Origine"
+      ]
+    },
+    {
       "id": "mail",
       "title": "Mail",
       "description": "Messaggi in ingresso e proposte di task da sottoporre a conferma.",
@@ -911,107 +1012,6 @@
         "v": 1,
         "striped": true
       }
-    },
-    {
-      "id": "calendario",
-      "title": "Calendario",
-      "description": "Calendario personale collegato (dimostrativo)",
-      "metrics": [
-        {
-          "label": "Eventi del mese",
-          "value": "8"
-        },
-        {
-          "label": "Questa settimana",
-          "value": "3"
-        },
-        {
-          "label": "Sincronizzati",
-          "value": "3"
-        }
-      ],
-      "columns": [
-        "Data",
-        "Ora",
-        "Voce",
-        "Ente",
-        "Tipo",
-        "Origine"
-      ],
-      "rows": [
-        [
-          "30/11/2026",
-          "09:00",
-          "Verifica dei procedimenti oltre termine",
-          "Comune di Borgoverde",
-          "Task",
-          "App"
-        ],
-        [
-          "03/12/2026",
-          "10:30",
-          "Consolidare report dei controlli",
-          "Comune di Valfiorita",
-          "Task",
-          "App"
-        ],
-        [
-          "06/12/2026",
-          "12:00",
-          "Riepilogo verifiche periodiche",
-          "Comune di Borgoverde",
-          "Scadenza",
-          "App"
-        ],
-        [
-          "08/12/2026",
-          "09:30",
-          "Verificare schema di convenzione",
-          "Comune di Borgoverde",
-          "Task",
-          "Calendario personale"
-        ],
-        [
-          "12/12/2026",
-          "11:00",
-          "Ricognizione misure di prevenzione",
-          "Unione dei Comuni del Lago",
-          "Misura",
-          "App"
-        ],
-        [
-          "16/12/2026",
-          "14:30",
-          "Coordinare calendario dei servizi",
-          "Comune di Borgoverde",
-          "Seduta",
-          "Calendario personale"
-        ],
-        [
-          "20/12/2026",
-          "09:00",
-          "Rilevazione attività formative",
-          "Comune di Valfiorita",
-          "Scadenza",
-          "App"
-        ],
-        [
-          "22/12/2026",
-          "08:30",
-          "Assenza programmata",
-          "Unione dei Comuni del Lago",
-          "Assenza",
-          "Calendario personale"
-        ]
-      ],
-      "form": [
-        "Data",
-        "Ora",
-        "Voce",
-        "Ente",
-        "Tipo",
-        "Origine"
-      ]
     }
   ],
   "layout": "bacheca",
